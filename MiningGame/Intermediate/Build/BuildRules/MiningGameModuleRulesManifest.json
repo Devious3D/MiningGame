@@ -1,0 +1,10 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\joe19\\Documents\\GitHub\\MiningGame\\MiningGame\\Source\\MiningGame\\MiningGame.Build.cs",
+		"C:\\Users\\joe19\\Documents\\GitHub\\MiningGame\\MiningGame\\Plugins\\VisualStudioTools\\Source\\VisualStudioBlueprintDebuggerHelper\\VisualStudioBlueprintDebuggerHelper.Build.cs",
+		"C:\\Users\\joe19\\Documents\\GitHub\\MiningGame\\MiningGame\\Plugins\\VisualStudioTools\\Source\\VisualStudioTools\\VisualStudioTools.Build.cs",
+		"C:\\Users\\joe19\\Documents\\GitHub\\MiningGame\\MiningGame\\Source\\MiningGame.Target.cs",
+		"C:\\Users\\joe19\\Documents\\GitHub\\MiningGame\\MiningGame\\Source\\MiningGameEditor.Target.cs"
+	],
+	"EngineVersion": "5.4.4"
+}

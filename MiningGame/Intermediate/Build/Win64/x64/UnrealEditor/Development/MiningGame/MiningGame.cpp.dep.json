@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\joe19\\documents\\github\\mininggame\\mininggame\\source\\mininggame\\mininggame.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\joe19\\documents\\github\\mininggame\\mininggame\\intermediate\\build\\win64\\x64\\mininggameeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\joe19\\documents\\github\\mininggame\\mininggame\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\mininggame\\definitions.mininggame.h",
+            "c:\\users\\joe19\\documents\\github\\mininggame\\mininggame\\source\\mininggame\\mininggame.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

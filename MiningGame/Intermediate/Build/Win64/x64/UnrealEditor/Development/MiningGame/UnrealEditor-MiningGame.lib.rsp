@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-MiningGame.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Users\joe19\Documents\GitHub\MiningGame\MiningGame\Intermediate\Build\Win64\x64\MiningGameEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.obj"
+"C:\Users\joe19\Documents\GitHub\MiningGame\MiningGame\Intermediate\Build\Win64\x64\UnrealEditor\Development\MiningGame\MiningGame.cpp.obj"
+"C:\Users\joe19\Documents\GitHub\MiningGame\MiningGame\Intermediate\Build\Win64\x64\UnrealEditor\Development\MiningGame\Default.rc2.res"
+/OUT:"C:\Users\joe19\Documents\GitHub\MiningGame\MiningGame\Intermediate\Build\Win64\x64\UnrealEditor\Development\MiningGame\UnrealEditor-MiningGame.lib"

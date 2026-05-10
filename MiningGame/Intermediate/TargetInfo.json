@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "MiningGame",
+			"Path": "..\\Source\\MiningGame.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "MiningGameEditor",
+			"Path": "..\\Source\\MiningGameEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
